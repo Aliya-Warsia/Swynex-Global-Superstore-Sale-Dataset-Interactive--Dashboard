@@ -19,18 +19,20 @@ Interactive Dashboard: An Interactive Power bi dashboard
 |Total Customer | 11K |
 
 ## Charts
-- Top 10 States by Profit
-- Profit by Product Category 
+- Country by Sale
 - Profit by Region
-- Profit by Sub-Category
-- Profit by Segment
-- Top 10 Country by Profit
+- Sale by Sub-Category
+- Sale by Category
+- Year Wise Trend Analysis
 
 
 ## Slicer ( Filter)
 - Total Sale by Region
-- Slicer for Sub-Category
-- Total Sale by Category 
+- Total Sale by Category
+
+## Tools Used in this dashboard
+- Microsoft Excel
+- Power Bi
 
 ## Business Insight 
 - 
