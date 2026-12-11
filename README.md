@@ -37,14 +37,14 @@ Interactive Dashboard: An Interactive Power bi dashboard
 ## Business Insight 
 - Business Impact & Insights – Sales Dashboard
 
-You can add this section to your GitHub README or project report:
-
 📈 Business Impact
-- Improved visibility into sales performance across regions, categories, and customer segments.
-- Helped identify top-performing products contributing the highest revenue.
-- Revealed underperforming categories, enabling better inventory and marketing decisions.
-- Highlighted seasonal sales trends to support demand forecasting and planning.
-- Enabled data-driven decision-making through interactive KPI tracking and visual analytics.
+##  Business Insights – Walmart Global Superstore Sales Dashboard
+1. Overall Sales Performance: Generated total sales of $4.91M with a total profit of $609.84K.
+2. Product Category Analysis: Technology generated the highest sales, followed by Office Supplies and Furniture.
+3. Sub-Category Analysis: Identified the top-performing sub-categories based on sales to understand product demand.
+4. Regional Profit Analysis: Compared profit across different regions to identify high- and low-performing areas.
+5. Country Analysis: Used the geographical map to understand sales distribution across countries.
+6. Year-wise Sales Trend: Observed a declining sales trend over the displayed years, highlighting the need to investigate sales performance.
 
 - 
 🔍 Key Insights
@@ -57,10 +57,9 @@ You can add this section to your GitHub README or project report:
 
 - 
 🎯  Recommendations
-- Focus marketing campaigns on high-profit product categories.
-- Improve profitability of low-margin products through pricing reviews.
-- Expand successful strategies from top-performing regions to other regions.
-- Implement loyalty programs for high-value customers.
-- Use seasonal trends for inventory and demand planning.
-
+- Focus on the high-performing Technology category.
+- Improve sales performance in low-performing categories.
+- Investigate the reasons behind the declining sales trend.
+- Review discount strategies to improve profitability.
+- Identify growth opportunities in different regions and countries.
 
